@@ -1,14 +1,14 @@
+import os
 import psycopg2
 from psycopg2.extras import RealDictCursor
 from scanner import detect_category, detect_description, normalize_plugin_key
 
-
 DB_CONFIG = {
-    "host": "localhost",
-    "port": 5433,
-    "dbname": "vst_launcher",
-    "user": "postgres",
-    "password": "1234",
+    "host": os.getenv("DB_HOST", "localhost"),
+    "port": int(os.getenv("DB_PORT", 5433)),
+    "dbname": os.getenv("DB_NAME", "vst_launcher"),
+    "user": os.getenv("DB_USER", "postgres"),
+    "password": os.getenv("DB_PASSWORD", "your_password"),
 }
 
 
