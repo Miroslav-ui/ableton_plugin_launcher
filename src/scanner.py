@@ -1,7 +1,7 @@
 import os
 import re
-from pedalboard import load_plugin
 
+from pedalboard import load_plugin
 
 DEFAULT_VST_FOLDERS = [
     r"C:\Program Files\Common Files\VST3",
@@ -213,10 +213,7 @@ def is_junk_plugin(name, full_path):
     if any(k in lower_name for k in JUNK_KEYWORDS):
         return True
 
-    if lower_path.endswith(".dll") and (".vst3\\" in lower_path or ".vst3/" in lower_path):
-        return True
-
-    return False
+    return bool(lower_path.endswith(".dll") and (".vst3\\" in lower_path or ".vst3/" in lower_path))
 
 
 def detect_category(plugin_name):
@@ -312,7 +309,7 @@ def scan_plugin_folder(folder_path=None):
 
             for filename in files:
                 lower = filename.lower()
-                if lower.endswith(".vst3") or lower.endswith(".dll"):
+                if lower.endswith((".vst3", ".dll")):
                     full_path = os.path.normpath(os.path.join(root, filename))
                     plugin_name = os.path.splitext(filename)[0]
                     if full_path not in seen_paths and not is_junk_plugin(plugin_name, full_path):

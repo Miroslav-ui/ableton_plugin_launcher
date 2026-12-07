@@ -1,46 +1,47 @@
 import random
-from PyQt5.QtCore import Qt, QSize, QThread, QTimer, pyqtSignal
+
+from PyQt5.QtCore import QSize, Qt, QThread, QTimer, pyqtSignal
 from PyQt5.QtWidgets import (
     QApplication,
+    QComboBox,
     QDialog,
-    QWidget,
-    QVBoxLayout,
+    QFileDialog,
+    QFrame,
     QHBoxLayout,
-    QPushButton,
+    QLabel,
+    QLineEdit,
     QListWidget,
     QListWidgetItem,
-    QComboBox,
-    QLineEdit,
-    QTextEdit,
-    QLabel,
-    QFileDialog,
-    QMessageBox,
-    QFrame,
     QMenu,
+    QMessageBox,
+    QPushButton,
+    QTextEdit,
+    QVBoxLayout,
+    QWidget,
+)
+
+from actions import (
+    clean_database_junk,
+    export_backup_json,
+    import_backup_json,
+    inspect_plugin,
+    open_in_explorer,
+    remove_plugin,
+    run_folder_scan,
+    save_plugin_details,
+    send_chain_to_ableton,
+    send_to_ableton,
 )
 from database import (
-    get_plugins,
-    get_chains,
+    add_plugin_to_chain,
     create_chain,
     delete_chain,
-    add_plugin_to_chain,
+    get_chains,
+    get_plugins,
     remove_chain_item,
 )
 from scanner import CATEGORIES_7, detect_description
 from smart_search import smart_recommend
-from actions import (
-    run_folder_scan,
-    clean_database_junk,
-    remove_plugin,
-    save_plugin_details,
-    inspect_plugin,
-    open_in_explorer,
-    send_to_ableton,
-    send_chain_to_ableton,
-    export_backup_json,
-    import_backup_json,
-)
-
 
 CLEAN_DARK_STYLE = """
 QWidget, QDialog {

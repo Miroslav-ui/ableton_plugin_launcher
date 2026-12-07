@@ -3,17 +3,17 @@ import os
 import socket
 import subprocess
 import time
+
 from database import (
-    upsert_plugin,
-    update_plugin,
     cleanup_junk_plugins,
     delete_plugin_by_id,
-    record_plugin_launch,
     export_user_data,
     import_user_data,
+    record_plugin_launch,
+    update_plugin,
+    upsert_plugin,
 )
-from scanner import scan_plugin_folder, check_plugin_file
-
+from scanner import check_plugin_file, scan_plugin_folder
 
 BRIDGE_HOST = "127.0.0.1"
 BRIDGE_PORT = 19845
@@ -75,7 +75,7 @@ def send_to_ableton(plugin_name, plugin_id=None):
         if ok and plugin_id:
             record_plugin_launch(plugin_id)
         return ok, resp.get("msg", "Готово.")
-    except socket.timeout:
+    except TimeoutError:
         return False, "Ableton не ответил. Открой Ableton и включи VstBridge в Settings -> MIDI."
     except Exception as exc:
         return False, f"Ошибка связи с Ableton: {exc}"

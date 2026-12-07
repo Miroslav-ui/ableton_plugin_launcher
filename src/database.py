@@ -1,4 +1,4 @@
-import os
+﻿import os
 import psycopg2
 from psycopg2.extras import RealDictCursor
 from scanner import detect_category, detect_description, normalize_plugin_key
@@ -207,7 +207,7 @@ def record_plugin_launch(plugin_id):
             conn.commit()
 
 
-# --- Цепочки плагинов (Chains) ---
+# --- Р¦РµРїРѕС‡РєРё РїР»Р°РіРёРЅРѕРІ (Chains) ---
 
 def get_chains():
     with get_connection() as conn:
@@ -273,7 +273,7 @@ def remove_chain_item(item_id):
             conn.commit()
 
 
-# --- Экспорт / Импорт JSON ---
+# --- Р­РєСЃРїРѕСЂС‚ / РРјРїРѕСЂС‚ JSON ---
 
 def export_user_data():
     plugins = get_plugins("All")
