@@ -1,0 +1,192 @@
+{
+  "plugins": {
+    "Compressors": [
+      {
+        "name": "FabFilter Pro-C 2",
+        "fmt": "VST3",
+        "desc": "Плотный бас, саб и вокал",
+        "size": "13.3 MB",
+        "active": true,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "UAD 1176",
+        "fmt": "VST3",
+        "desc": "Быстрая атака на барабаны",
+        "size": "24.1 MB",
+        "active": false,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "Waves CLA-2A",
+        "fmt": "VST2",
+        "desc": "Мягкий опто-компрессор",
+        "size": "18.5 MB",
+        "active": false,
+        "fav": false,
+        "quarantine": false
+      },
+      {
+        "name": "Soundtoys Devil-Loc",
+        "fmt": "VST3",
+        "desc": "Жёсткая сатурация и сжатие",
+        "size": "15.8 MB",
+        "active": false,
+        "fav": false,
+        "quarantine": false
+      }
+    ],
+    "EQs": [
+      {
+        "name": "FabFilter Pro-Q 4",
+        "fmt": "VST3",
+        "desc": "Динамический EQ и чистка",
+        "size": "16.2 MB",
+        "active": true,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "UAD Pultec EQP-1A",
+        "fmt": "VST3",
+        "desc": "Низ и мягкий воздух",
+        "size": "14.8 MB",
+        "active": true,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "TDR Nova",
+        "fmt": "VST3",
+        "desc": "Точная динамическая коррекция",
+        "size": "9.1 MB",
+        "active": false,
+        "fav": false,
+        "quarantine": false
+      }
+    ],
+    "Delay / Reverb": [
+      {
+        "name": "Valhalla VintageVerb",
+        "fmt": "VST3",
+        "desc": "Глубокий ревер на пэды и вокал",
+        "size": "8.4 MB",
+        "active": true,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "Soundtoys EchoBoy",
+        "fmt": "VST3",
+        "desc": "Аналоговый дилей и эхо",
+        "size": "22.6 MB",
+        "active": false,
+        "fav": true,
+        "quarantine": false
+      }
+    ],
+    "Saturation": [
+      {
+        "name": "RC-20 Retro Color",
+        "fmt": "VST3",
+        "desc": "Винтажный шум, плёнка и воббл",
+        "size": "31.2 MB",
+        "active": false,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "Soundtoys Decapitator",
+        "fmt": "VST3",
+        "desc": "Панч и тёплый перегруз",
+        "size": "17.9 MB",
+        "active": false,
+        "fav": false,
+        "quarantine": false
+      }
+    ],
+    "Synths": [
+      {
+        "name": "Omnisphere",
+        "fmt": "VST3",
+        "desc": "Текстуры, пэды и атмосфера",
+        "size": "64.0 MB",
+        "active": true,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "Arturia Pigments",
+        "fmt": "VST3",
+        "desc": "Современный саунд-дизайн",
+        "size": "48.5 MB",
+        "active": false,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "Vital",
+        "fmt": "VST3",
+        "desc": "Таблично-волновой синтезатор",
+        "size": "29.0 MB",
+        "active": false,
+        "fav": false,
+        "quarantine": false
+      }
+    ],
+    "De-essers": [
+      {
+        "name": "FabFilter Pro-DS",
+        "fmt": "VST3",
+        "desc": "Мягкий контроль сибилянтов",
+        "size": "11.0 MB",
+        "active": true,
+        "fav": true,
+        "quarantine": false
+      },
+      {
+        "name": "iZotope De-Esser",
+        "fmt": "VST3",
+        "desc": "Чистка резких верхов",
+        "size": "14.2 MB",
+        "active": false,
+        "fav": false,
+        "quarantine": false
+      }
+    ],
+    "Limiters": [
+      {
+        "name": "FabFilter Pro-L 2",
+        "fmt": "VST3",
+        "desc": "Прозрачный мастеринг-лимитер",
+        "size": "15.1 MB",
+        "active": true,
+        "fav": true,
+        "quarantine": false
+      }
+    ],
+    "Utilities": [
+      {
+        "name": "Youlean Loudness Meter",
+        "fmt": "VST3",
+        "desc": "Контроль LUFS и громкости",
+        "size": "7.5 MB",
+        "active": true,
+        "fav": false,
+        "quarantine": false
+      }
+    ]
+  },
+  "notes": {
+    "Compressors": "Для плотного баса и вокала — быстрая атака на ударные, мягкий релиз на голос.",
+    "EQs": "Вырезать гул 120–200 Hz и добавить воздуха выше 10 kHz.",
+    "Delay / Reverb": "Короткий хвост для объёма, длинный — для атмосферных переходов.",
+    "Saturation": "Лёгкий нагрев на шину инструментов без потери читаемости.",
+    "Synths": "Базовые слои для тёмных аккордов, лидов и пэдов.",
+    "De-essers": "Срезать лишний песок на вокале перед компрессором.",
+    "Limiters": "Контроль пиков на мастере без пампинга.",
+    "Utilities": "Мониторинг громкости и служебные модули."
+  }
+}

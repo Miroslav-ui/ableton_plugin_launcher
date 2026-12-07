@@ -1,0 +1,200 @@
+﻿name;format;shelf;book;status;note;path
+Carve EQ;VST2;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\Carve EQ.dll
+Carve EQ;VST3;1. EQ & Filters;Parametric EQ;Quarantine;Auto-sorted;C:\Projects\ableton_plugin_launcher\quarantine\Carve EQ.vst3
+FabFilter Pro-Q 4;VST3;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\FabFilter Pro-Q 4.vst3
+FilterFreak1;VST2;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\FilterFreak1.dll
+FilterFreak2;VST2;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\FilterFreak2.dll
+Slice EQ;VST3;1. EQ & Filters;Parametric EQ;Quarantine;No description;C:\Projects\ableton_plugin_launcher\quarantine\Slice EQ.vst3
+Slice EQ;VST2;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\Slice EQ.dll
+kHs 3-Band EQ;VST3;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs 3-Band EQ.vst3
+kHs 3-Band EQ;VST2;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs 3-Band EQ.dll
+kHs Comb Filter;VST3;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Comb Filter.vst3
+kHs Comb Filter;VST2;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Comb Filter.dll
+kHs Formant Filter;VST2;1. EQ & Filters;Parametric EQ;Active;No description;C:\Program Files\VSTPlugins\kiloHearts\kHs Formant Filter.dll
+kHs Formant Filter;VST3;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Formant Filter.vst3
+kHs Ladder Filter;VST3;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Ladder Filter.vst3
+kHs Ladder Filter;VST2;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Ladder Filter.dll
+kHs Nonlinear Filter;VST3;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Nonlinear Filter.vst3
+kHs Nonlinear Filter;VST2;1. EQ & Filters;Parametric EQ;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Nonlinear Filter.dll
+TDR Nova;VST3;1. EQ & Filters;Dynamic EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\TDR Nova.vst3
+uaudio_pultec_hlf-3c;VST3;1. EQ & Filters;Analog EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\uaudio_pultec_hlf-3c.vst3
+uaudio_pultec_meq-5;VST3;1. EQ & Filters;Analog EQ;Active;Auto-sorted;C:\Program Files\Common Files\VST3\uaudio_pultec_meq-5.vst3
+DevilLoc;VST2;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\DevilLoc.dll
+DevilLocDeluxe;VST2;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\DevilLocDeluxe.dll
+FabFilter Pro-C 3;VST3;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\Common Files\VST3\FabFilter\FabFilter Pro-C 3.vst3
+kHs Compactor;VST2;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Compactor.dll
+kHs Compactor;VST3;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Compactor.vst3
+kHs Compressor;VST3;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Compressor.vst3
+kHs Compressor;VST2;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Compressor.dll
+kHs Dynamics;VST2;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Dynamics.dll
+kHs Dynamics;VST3;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Dynamics.vst3
+kHs Transient Shaper;VST3;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Transient Shaper.vst3
+kHs Transient Shaper;VST2;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Transient Shaper.dll
+uaudio_ua_1176_rev_a;VST3;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\Common Files\VST3\uaudio_ua_1176_rev_a.vst3
+uaudio_ua_1176ae;VST3;2. Dynamics;Compressors;Active;Auto-sorted;C:\Program Files\Common Files\VST3\uaudio_ua_1176ae.vst3
+FabFilter Pro-L 2;VST3;2. Dynamics;Limiters;Active;Auto-sorted;C:\Program Files\Common Files\VST3\FabFilter\FabFilter Pro-L 2.vst3
+kHs Clipper;VST3;2. Dynamics;Limiters;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Clipper.vst3
+kHs Clipper;VST2;2. Dynamics;Limiters;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Clipper.dll
+kHs Limiter;VST3;2. Dynamics;Limiters;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Limiter.vst3
+kHs Limiter;VST2;2. Dynamics;Limiters;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Limiter.dll
+FabFilter Pro-DS;VST3;2. Dynamics;De-essers;Active;Auto-sorted;C:\Program Files\Common Files\VST3\FabFilter\FabFilter Pro-DS.vst3
+kHs Gate;VST2;2. Dynamics;Gates & Expanders;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Gate.dll
+kHs Gate;VST3;2. Dynamics;Gates & Expanders;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Gate.vst3
+kHs Trance Gate;VST3;2. Dynamics;Gates & Expanders;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Trance Gate.vst3
+kHs Trance Gate;VST2;2. Dynamics;Gates & Expanders;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Trance Gate.dll
+FabFilter Pro-R 2;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\FabFilter\FabFilter Pro-R 2.vst3
+ValhallaFutureVerb;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaFutureVerb.vst3
+ValhallaPlate;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaPlate.vst3
+ValhallaRoom;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaRoom.vst3
+ValhallaShimmer;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaShimmer.vst3
+ValhallaSupermassive;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaSupermassive.vst3
+ValhallaVintageVerb;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaVintageVerb.vst3
+kHs Convolver;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Convolver.vst3
+kHs Convolver;VST2;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Convolver.dll
+kHs Reverb;VST3;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Reverb.vst3
+kHs Reverb;VST2;3. Time & Space;Reverbs;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Reverb.dll
+EchoBoy;VST2;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\EchoBoy.dll
+LittlePrimalTap;VST2;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\LittlePrimalTap.dll
+PrimalTap;VST2;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\PrimalTap.dll
+ValhallaDelay;VST3;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaDelay.vst3
+ValhallaFreqEcho;VST3;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaFreqEcho.vst3
+kHs Delay;VST3;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Delay.vst3
+kHs Delay;VST2;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Delay.dll
+kHs Dual Delay;VST3;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Dual Delay.vst3
+kHs Dual Delay;VST2;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Dual Delay.dll
+kHs Haas;VST2;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Haas.dll
+kHs Haas;VST3;3. Time & Space;Delays;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Haas.vst3
+Decapitator;VST2;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\Decapitator.dll
+FabFilter Saturn 2;VST3;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\Common Files\VST3\FabFilter\FabFilter Saturn 2.vst3
+Faturator;VST3;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\Common Files\VST3\Faturator.vst3
+Faturator;VST2;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\Faturator.dll
+LittleRadiator;VST2;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\LittleRadiator.dll
+Radiator;VST2;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\Radiator.dll
+Vinyl;VST3;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\Common Files\VST3\iZotope\Vinyl.vst3
+kHs Bitcrush;VST3;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Bitcrush.vst3
+kHs Bitcrush;VST2;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Bitcrush.dll
+kHs Distortion;VST2;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Distortion.dll
+kHs Distortion;VST3;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Distortion.vst3
+kHs Phase Distortion;VST3;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Phase Distortion.vst3
+kHs Phase Distortion;VST2;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Phase Distortion.dll
+kHs Tape Stop;VST3;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Tape Stop.vst3
+kHs Tape Stop;VST2;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Tape Stop.dll
+uaudio_empirical_labs_fatso_sr;VST3;4. Modulation & Saturation;Saturators;Active;Auto-sorted;C:\Program Files\Common Files\VST3\uaudio_empirical_labs_fatso_sr.vst3
+Auto-Tune Pro;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Antares\Auto-Tune Pro.vst3
+Crystallizer;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\Crystallizer.dll
+Disperser;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Disperser.vst3
+Disperser;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\Disperser.dll
+EffectRack;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\EffectRack.dll
+LittleAlterBoy;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\LittleAlterBoy.dll
+LittleMicroShift;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\LittleMicroShift.dll
+Melodyne;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Celemony\Melodyne\Melodyne.vst3
+MicroShift;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\MicroShift.dll
+PanMan;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\PanMan.dll
+ShaperBox 3;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\ShaperBox 3.vst3
+Tremolator;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\Tremolator.dll
+ValhallaSpaceModulator;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaSpaceModulator.vst3
+ValhallaUberMod;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\ValhallaDSP\ValhallaUberMod.vst3
+kHs Chorus;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Chorus.dll
+kHs Chorus;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Chorus.vst3
+kHs Ensemble;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Ensemble.vst3
+kHs Ensemble;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Ensemble.dll
+kHs Flanger;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Flanger.vst3
+kHs Flanger;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Flanger.dll
+kHs Phaser;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Phaser.vst3
+kHs Phaser;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Phaser.dll
+kHs Pitch Shifter;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Pitch Shifter.vst3
+kHs Pitch Shifter;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Pitch Shifter.dll
+kHs Ring Mod;VST2;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Ring Mod.dll
+kHs Ring Mod;VST3;4. Modulation & Saturation;Modulation (Chorus / Flanger);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Ring Mod.vst3
+ANA2 x64;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Sonic Academy\ANA2 x64.vst3
+ARP 2600 V3;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\ARP 2600 V3.vst3
+Acid V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Acid V.vst3
+Analog Lab V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Analog Lab V.vst3
+Buchla Easel V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Buchla Easel V.vst3
+CMI V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\CMI V.vst3
+CS-80 V4;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\CS-80 V4.vst3
+CZ V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\CZ V.vst3
+DX7 V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\DX7 V.vst3
+Emulator II V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Emulator II V.vst3
+FX-Omnisphere;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Spectrasonics\FX-Omnisphere.vst3
+FabFilter One;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\FabFilter\FabFilter One.vst3
+FabFilter Twin 3;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\FabFilter\FabFilter Twin 3.vst3
+Jun-6 V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Jun-6 V.vst3
+Jup-8 V4;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Jup-8 V4.vst3
+Jup-8000 V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Jup-8000 V.vst3
+KORG MS-20 V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\KORG MS-20 V.vst3
+Matrix-12 V2;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Matrix-12 V2.vst3
+Mini V4;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Mini V4.vst3
+MiniBrute V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\MiniBrute V.vst3
+MiniFreak V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\MiniFreak V.vst3
+Modular V3;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Modular V3.vst3
+Nexus;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Nexus.vst3
+OP-Xa V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\OP-Xa V.vst3
+Omnisphere;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Spectrasonics\Omnisphere.vst3
+Phase Plant;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Phase Plant.vst3
+Phase Plant;VST2;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\Phase Plant.dll
+Pigments;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Pigments.vst3
+Prophet-5 V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Prophet-5 V.vst3
+Prophet-VS V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Prophet-VS V.vst3
+SEM V3;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\SEM V3.vst3
+SQ80 V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\SQ80 V.vst3
+Solina V2;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Solina V2.vst3
+Spire-1.5;VST2;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\VSTPlugins\Spire-1.5.dll
+Synclavier V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Synclavier V.vst3
+Synthi V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Synthi V.vst3
+Synthx V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Synthx V.vst3
+Vital;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Vital.vst3
+Vocoder V;VST3;5. Instruments & Synths;Synthesizers (Serum, Vital);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Vocoder V.vst3
+Augmented BRASS;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Augmented BRASS.vst3
+Augmented GRAND PIANO;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Augmented GRAND PIANO.vst3
+Augmented MALLETS;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Augmented MALLETS.vst3
+Augmented STRINGS;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Augmented STRINGS.vst3
+Augmented VOICES;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Augmented VOICES.vst3
+Augmented WOODWINDS;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Augmented WOODWINDS.vst3
+Augmented YANGTZE;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Augmented YANGTZE.vst3
+B-3 V2;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\B-3 V2.vst3
+CP-70 V;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\CP-70 V.vst3
+Clavinet V;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Clavinet V.vst3
+Farfisa V;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Farfisa V.vst3
+Mellotron V;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Mellotron V.vst3
+Piano V3;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Piano V3.vst3
+Stage-73 V2;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Stage-73 V2.vst3
+Trilian;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Spectrasonics\Trilian.vst3
+VOX Continental V2;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\VOX Continental V2.vst3
+Wurli V3;VST3;5. Instruments & Synths;Samplers & Romplers (Kontakt);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Arturia\Wurli V3.vst3
+XO;VST3;5. Instruments & Synths;Drum Machines;Active;Auto-sorted;C:\Program Files\Common Files\VST3\XLN Audio\XO.vst3
+Auto-Key;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Antares\Auto-Key.vst3
+Multipass;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\Multipass.dll
+Multipass;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Multipass.vst3
+PhaseMistress;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\SoundToys\PhaseMistress.dll
+Snap Heap;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Snap Heap.vst3
+Snap Heap;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\Snap Heap.dll
+Virtual Mix Rack;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\Slate Digital\Virtual Mix Rack.vst3
+WaveShell1-VST3 17.1_x64;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\WaveShell1-VST3 17.1_x64.vst3
+WaveShell1-VST3 17.2_x64;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\WaveShell1-VST3 17.2_x64.vst3
+WaveShell1-VST3-ARA 17.1_x64;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\WaveShell1-VST3-ARA 17.1_x64.vst3
+kHs Filter;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Filter.vst3
+kHs Filter;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Filter.dll
+kHs Filter Table;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Filter Table.vst3
+kHs Filter Table;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Filter Table.dll
+kHs Frequency Shifter;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Frequency Shifter.dll
+kHs Frequency Shifter;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Frequency Shifter.vst3
+kHs Gain;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Gain.dll
+kHs Gain;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Gain.vst3
+kHs Group;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Group.dll
+kHs Group;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Group.vst3
+kHs Host Proxy;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Host Proxy.vst3
+kHs Host Proxy;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Host Proxy.dll
+kHs Resonator;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Resonator.vst3
+kHs Resonator;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Resonator.dll
+kHs Reverser;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Reverser.dll
+kHs Reverser;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Reverser.vst3
+kHs Shaper;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Shaper.dll
+kHs Shaper;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Shaper.vst3
+kHs Shaper Table;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Shaper Table.vst3
+kHs Shaper Table;VST2;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Shaper Table.dll
+uaudio_hemisphere;VST3;7. Utilities & Analyzers;Analyzers (SPAN, LUFS);Active;Auto-sorted;C:\Program Files\Common Files\VST3\uaudio_hemisphere.vst3
+kHs Channel Mixer;VST3;7. Utilities & Analyzers;Stereo Imagers;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Channel Mixer.vst3
+kHs Channel Mixer;VST2;7. Utilities & Analyzers;Stereo Imagers;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Channel Mixer.dll
+kHs Stereo;VST2;7. Utilities & Analyzers;Stereo Imagers;Active;Auto-sorted;C:\Program Files\VSTPlugins\kiloHearts\kHs Stereo.dll
+kHs Stereo;VST3;7. Utilities & Analyzers;Stereo Imagers;Active;Auto-sorted;C:\Program Files\Common Files\VST3\kHs Stereo.vst3
